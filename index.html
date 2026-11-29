@@ -34,57 +34,61 @@
         "n4  n5  n6  sub"
         "n1  n2  n3  add"
         "n0  n0  dot eql";
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-rows: repeat(5, minmax(0, 1fr));
     }
-    .area-del { grid-area: del; }
-    .area-sgn { grid-area: sgn; }
-    .area-clr { grid-area: clr; }
-    .area-div { grid-area: div; }
-    .area-mul { grid-area: mul; }
-    .area-7   { grid-area: n7; }
-    .area-8   { grid-area: n8; }
-    .area-9   { grid-area: n9; }
-    .area-4   { grid-area: n4; }
-    .area-5   { grid-area: n5; }
-    .area-6   { grid-area: n6; }
-    .area-1   { grid-area: n1; }
-    .area-2   { grid-area: n2; }
-    .area-3   { grid-area: n3; }
-    .area-0   { grid-area: n0; }
-    .area-dot { grid-area: dot; }
-    .area-add { grid-area: add; }
-    .area-sub { grid-area: sub; }
-    .area-eql { grid-area: eql; }
+    .gridarea-del { grid-area: del; }
+    .gridarea-sgn { grid-area: sgn; }
+    .gridarea-clr { grid-area: clr; }
+    .gridarea-div { grid-area: div; }
+    .gridarea-mul { grid-area: mul; }
+    .gridarea-7   { grid-area: n7; }
+    .gridarea-8   { grid-area: n8; }
+    .gridarea-9   { grid-area: n9; }
+    .gridarea-4   { grid-area: n4; }
+    .gridarea-5   { grid-area: n5; }
+    .gridarea-6   { grid-area: n6; }
+    .gridarea-1   { grid-area: n1; }
+    .gridarea-2   { grid-area: n2; }
+    .gridarea-3   { grid-area: n3; }
+    .gridarea-0   { grid-area: n0; }
+    .gridarea-dot { grid-area: dot; }
+    .gridarea-add { grid-area: add; }
+    .gridarea-sub { grid-area: sub; }
+    .gridarea-eql { grid-area: eql; }
   </style>
   <script type="module" src="dist/index.js"></script>
 </head>
 
-<body class="flex flex-col items-cross-center g-5">
+<body class="flex flex-col items-cross-center g-5 p-4">
   <header>
     <h1 class="title">Calculator</h1>
   </header>
 
-  <main class="flex flex-col items-cross-center g-4 flexweight-1">
-    <output id="display"></output>
-    <div id="keypad" class="grid grid-cols-4 grid-rows-5 g-2">
-      <button class="area-clr" type="button" data-type="action" data-value="clear">Clr</button>
-      <button class="area-del" type="button" data-type="action" data-value="delete">Del</button>
-      <button class="area-sgn" type="button" data-type="action" data-value="sign">±</button>
-      <button class="area-div" type="button" data-type="operator" data-value="/">÷</button>
-      <button class="area-7" type="button" data-type="digit" data-value="7">7</button>
-      <button class="area-8" type="button" data-type="digit" data-value="8">8</button>
-      <button class="area-9" type="button" data-type="digit" data-value="9">9</button>
-      <button class="area-mul" type="button" data-type="operator" data-value="*">×</button>
-      <button class="area-4" type="button" data-type="digit" data-value="4">4</button>
-      <button class="area-5" type="button" data-type="digit" data-value="5">5</button>
-      <button class="area-6" type="button" data-type="digit" data-value="6">6</button>
-      <button class="area-sub" type="button" data-type="operator" data-value="-">-</button>
-      <button class="area-1" type="button" data-type="digit" data-value="1">1</button>
-      <button class="area-2" type="button" data-type="digit" data-value="2">2</button>
-      <button class="area-3" type="button" data-type="digit" data-value="3">3</button>
-      <button class="area-add" type="button" data-type="operator" data-value="+">+</button>
-      <button class="area-0" type="button" data-type="digit" data-value="0">0</button>
-      <button class="area-dot" type="button" data-type="digit" data-value=".">.</button>
-      <button class="area-eql" type="button" data-type="action" data-value="equal">=</button>
+  <main class="flex flex-col items-cross-center cells-main-start g-2 flexweight-1 size-x-9">
+    <div class="flex flex-col items-cross-center g-2 size-x-9 p-3 b-1 r-4 sh-2">
+      <output id="display" class="size-x-9 size-y-4 p-2 b-1 b-double r-2"></output>
+      <div id="keypad" class="grid g-2 size-x-9 p-2 b-1 r-3">
+        <button class="gridarea-clr size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="clear">Clr</button>
+        <button class="gridarea-del size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="delete">Del</button>
+        <button class="gridarea-sgn size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="sign">±</button>
+        <button class="gridarea-div size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="/">÷</button>
+        <button class="gridarea-7 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="7">7</button>
+        <button class="gridarea-8 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="8">8</button>
+        <button class="gridarea-9 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="9">9</button>
+        <button class="gridarea-mul size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="*">×</button>
+        <button class="gridarea-4 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="4">4</button>
+        <button class="gridarea-5 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="5">5</button>
+        <button class="gridarea-6 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="6">6</button>
+        <button class="gridarea-sub size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="-">-</button>
+        <button class="gridarea-1 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="1">1</button>
+        <button class="gridarea-2 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="2">2</button>
+        <button class="gridarea-3 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="3">3</button>
+        <button class="gridarea-add size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="+">+</button>
+        <button class="gridarea-0 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="0">0</button>
+        <button class="gridarea-dot size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value=".">.</button>
+        <button class="gridarea-eql size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="equal">=</button>
+      </div>
     </div>
   </main>
 
