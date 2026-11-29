@@ -62,37 +62,37 @@
 
 <body class="flex flex-col items-cross-center g-5 p-4">
   <header>
-    <h1 class="title">Calculator</h1>
+    <h1 class="title font-5 font-bold text-center">Calculator</h1>
   </header>
 
   <main class="flex flex-col items-cross-center cells-main-start g-2 flexweight-1 size-x-9">
     <div class="flex flex-col items-cross-center g-2 size-x-9 p-3 b-1 r-4 sh-2">
-      <output id="display" class="size-x-9 size-y-4 p-2 b-1 b-double r-2"></output>
+      <output id="display" class="size-x-9 size-y-4 p-2 b-1 b-double r-2 font-code font-4 text-end"></output>
       <div id="keypad" class="grid g-2 size-x-9 p-2 b-1 r-3">
-        <button class="gridarea-clr size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="clear">Clr</button>
-        <button class="gridarea-del size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="delete">Del</button>
-        <button class="gridarea-sgn size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="sign">±</button>
-        <button class="gridarea-div size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="/">÷</button>
-        <button class="gridarea-7 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="7">7</button>
-        <button class="gridarea-8 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="8">8</button>
-        <button class="gridarea-9 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="9">9</button>
-        <button class="gridarea-mul size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="*">×</button>
-        <button class="gridarea-4 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="4">4</button>
-        <button class="gridarea-5 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="5">5</button>
-        <button class="gridarea-6 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="6">6</button>
-        <button class="gridarea-sub size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="-">-</button>
-        <button class="gridarea-1 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="1">1</button>
-        <button class="gridarea-2 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="2">2</button>
-        <button class="gridarea-3 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="3">3</button>
-        <button class="gridarea-add size-y-4 b-1 r-2 sh-2" type="button" data-type="operator" data-value="+">+</button>
-        <button class="gridarea-0 size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value="0">0</button>
-        <button class="gridarea-dot size-y-4 b-1 r-2 sh-2" type="button" data-type="digit" data-value=".">.</button>
-        <button class="gridarea-eql size-y-4 b-1 r-2 sh-2" type="button" data-type="action" data-value="equal">=</button>
+        <button class="gridarea-clr size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="action" data-value="clear">Clr</button>
+        <button class="gridarea-del size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="action" data-value="delete">Del</button>
+        <button class="gridarea-sgn size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="action" data-value="sign">±</button>
+        <button class="gridarea-div size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="operator" data-value="/">÷</button>
+        <button class="gridarea-7 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="7">7</button>
+        <button class="gridarea-8 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="8">8</button>
+        <button class="gridarea-9 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="9">9</button>
+        <button class="gridarea-mul size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="operator" data-value="*">×</button>
+        <button class="gridarea-4 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="4">4</button>
+        <button class="gridarea-5 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="5">5</button>
+        <button class="gridarea-6 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="6">6</button>
+        <button class="gridarea-sub size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="operator" data-value="-">-</button>
+        <button class="gridarea-1 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="1">1</button>
+        <button class="gridarea-2 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="2">2</button>
+        <button class="gridarea-3 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="3">3</button>
+        <button class="gridarea-add size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="operator" data-value="+">+</button>
+        <button class="gridarea-0 size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value="0">0</button>
+        <button class="gridarea-dot size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="digit" data-value=".">.</button>
+        <button class="gridarea-eql size-y-4 b-1 r-2 sh-2 font-3 font-bold" type="button" data-type="action" data-value="equal">=</button>
       </div>
     </div>
   </main>
 
-  <footer class="flex cells-main-center">
+  <footer class="flex cells-main-center font-1 font-italic">
     <p>&copy; <time datetime="2026">2026</time> Singularwind</p>
   </footer>
 </body>
