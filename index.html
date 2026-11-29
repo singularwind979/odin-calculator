@@ -25,39 +25,70 @@
 
   <!-- CSS and JS entry points -->
   <link rel="stylesheet" href="styles/entry.css">
+  <style>
+    /* keypad: 4x5 named areas; equals is tall, zero is wide */
+    #keypad {
+      grid-template-areas:
+        "clr del sgn div"
+        "n7  n8  n9  mul"
+        "n4  n5  n6  sub"
+        "n1  n2  n3  add"
+        "n0  n0  dot eql";
+    }
+    .area-del { grid-area: del; }
+    .area-sgn { grid-area: sgn; }
+    .area-clr { grid-area: clr; }
+    .area-div { grid-area: div; }
+    .area-mul { grid-area: mul; }
+    .area-7   { grid-area: n7; }
+    .area-8   { grid-area: n8; }
+    .area-9   { grid-area: n9; }
+    .area-4   { grid-area: n4; }
+    .area-5   { grid-area: n5; }
+    .area-6   { grid-area: n6; }
+    .area-1   { grid-area: n1; }
+    .area-2   { grid-area: n2; }
+    .area-3   { grid-area: n3; }
+    .area-0   { grid-area: n0; }
+    .area-dot { grid-area: dot; }
+    .area-add { grid-area: add; }
+    .area-sub { grid-area: sub; }
+    .area-eql { grid-area: eql; }
+  </style>
   <script type="module" src="dist/index.js"></script>
 </head>
 
-<body>
+<body class="flex flex-col items-cross-center g-5">
   <header>
     <h1 class="title">Calculator</h1>
   </header>
 
-  <main>
+  <main class="flex flex-col items-cross-center g-4 flexweight-1">
     <output id="display"></output>
-    <div id="keypad">
+    <div id="keypad" class="grid grid-cols-4 grid-rows-5 g-2">
       <button class="area-clr" type="button" data-type="action" data-value="clear">Clr</button>
       <button class="area-del" type="button" data-type="action" data-value="delete">Del</button>
-      <button class="area-eql" type="button" data-type="action" data-value="equal">=</button>
-      <button class="area-0" type="button" data-type="digit" data-value="0">0</button>
-      <button class="area-1" type="button" data-type="digit" data-value="1">1</button>
-      <button class="area-2" type="button" data-type="digit" data-value="2">2</button>
-      <button class="area-3" type="button" data-type="digit" data-value="3">3</button>
-      <button class="area-4" type="button" data-type="digit" data-value="4">4</button>
-      <button class="area-5" type="button" data-type="digit" data-value="5">5</button>
-      <button class="area-6" type="button" data-type="digit" data-value="6">6</button>
+      <button class="area-sgn" type="button" data-type="action" data-value="sign">±</button>
+      <button class="area-div" type="button" data-type="operator" data-value="/">÷</button>
       <button class="area-7" type="button" data-type="digit" data-value="7">7</button>
       <button class="area-8" type="button" data-type="digit" data-value="8">8</button>
       <button class="area-9" type="button" data-type="digit" data-value="9">9</button>
-      <button class="area-dot" type="button" data-type="digit" data-value=".">.</button>
-      <button class="area-add" type="button" data-type="operator" data-value="+">+</button>
-      <button class="area-sub" type="button" data-type="operator" data-value="-">-</button>
       <button class="area-mul" type="button" data-type="operator" data-value="*">×</button>
-      <button class="area-div" type="button" data-type="operator" data-value="/">÷</button>
+      <button class="area-4" type="button" data-type="digit" data-value="4">4</button>
+      <button class="area-5" type="button" data-type="digit" data-value="5">5</button>
+      <button class="area-6" type="button" data-type="digit" data-value="6">6</button>
+      <button class="area-sub" type="button" data-type="operator" data-value="-">-</button>
+      <button class="area-1" type="button" data-type="digit" data-value="1">1</button>
+      <button class="area-2" type="button" data-type="digit" data-value="2">2</button>
+      <button class="area-3" type="button" data-type="digit" data-value="3">3</button>
+      <button class="area-add" type="button" data-type="operator" data-value="+">+</button>
+      <button class="area-0" type="button" data-type="digit" data-value="0">0</button>
+      <button class="area-dot" type="button" data-type="digit" data-value=".">.</button>
+      <button class="area-eql" type="button" data-type="action" data-value="equal">=</button>
     </div>
   </main>
 
-  <footer>
+  <footer class="flex cells-main-center">
     <p>&copy; <time datetime="2026">2026</time> Singularwind</p>
   </footer>
 </body>
